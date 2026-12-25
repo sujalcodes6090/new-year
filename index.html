@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4eb">
+<title>Khushi's Little New Year Journey ✨</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="confetti-bg" aria-hidden="true"></div>
+<header><div class="brand">✿ a little something for <b>Khushi</b></div><div class="counter" id="counter">01 <i>/ 10</i></div></header>
+<div class="progress"><span id="progress"></span></div>
+<main>
+<section class="step active" data-step="0">
+ <div class="pill">A NEW YEAR SURPRISE · 2027</div>
+ <div class="welcome-art"><span class="sun">☀</span><span class="flower f1">✿</span><span class="flower f2">✽</span><span class="spark s1">✦</span><span class="spark s2">✧</span></div>
+ <p class="smalltop">HEY KHUSHI…</p><h1>I made a<br><em>little world</em><br>for you.</h1>
+ <p class="lead">Not just a website. Ten tiny moments, one after another, made to bring a smile to your face.</p>
+ <button class="next primary">Let's begin <span>→</span></button>
+ <p class="hint">Best experienced one step at a time ♡</p>
+</section>
+<section class="step" data-step="1">
+ <div class="pill">01 · A SMALL HELLO</div><p class="smalltop">FIRST THINGS FIRST</p><h2>Dear Khushi,</h2>
+ <div class="note-card"><span class="sticker">♡</span><p>Before the year gets busy with new plans and new days, I wanted to make a little pause — just to celebrate the memories, laughs and friendship we already have.</p><p class="signature">— Sujal</p></div>
+ <button class="next primary">Aww, continue <span>→</span></button>
+</section>
+<section class="step" data-step="2">
+ <div class="pill">02 · MEMORY NO. 1</div><p class="smalltop">THE PHOTO THAT STARTED IT</p><h2>Some moments<br><em>just stay.</em></h2>
+ <figure class="photo-frame tilt-left"><img src="assets/photos/photo-1.webp" alt="A fun photo of Khushi and Sujal"><figcaption>Our silly little moments <b>♡</b></figcaption></figure>
+ <p class="caption">A tiny snapshot, but a memory worth keeping.</p>
+ <button class="next primary">Next memory <span>→</span></button>
+</section>
+<section class="step" data-step="3">
+ <div class="pill">03 · MEMORY NO. 2</div><p class="smalltop">A LITTLE MORE HAPPINESS</p><h2>Smiles look good<br><em>in memories.</em></h2>
+ <figure class="photo-frame tilt-right"><img src="assets/photos/photo-3.webp" alt="Sujal and Khushi together"><figcaption>One for the memory book <b>✿</b></figcaption></figure>
+ <p class="caption">Hope we collect many more moments like this.</p>
+ <button class="next primary">Keep going <span>→</span></button>
+</section>
+<section class="step" data-step="4">
+ <div class="pill">04 · MEMORY NO. 3</div><p class="smalltop">OUR LITTLE PHOTO ALBUM</p><h2>More photos,<br><em>more stories.</em></h2>
+ <div class="mini-gallery">
+  <img src="assets/photos/photo-2.webp" alt="Selfie together">
+  <img src="assets/photos/photo-4.webp" alt="A day together">
+  <img src="assets/photos/photo-5.webp" alt="A photo together">
+  <img src="assets/photos/photo-6.webp" alt="A favourite moment">
+ </div>
+ <p class="caption">Every picture has its own little story. ♡</p>
+ <button class="next primary">There's more <span>→</span></button>
+</section>
+<section class="step" data-step="5">
+ <div class="pill">05 · A QUICK GAME</div><p class="smalltop">JUST FOR FUN</p><h2>Pick a little<br><em>happy thought.</em></h2>
+ <p class="lead">Tap any card. No wrong answers here.</p>
+ <div class="thoughts">
+  <button class="thought" data-thought="A day full of laughter and zero worries.">☀<span>Sunny day</span></button>
+  <button class="thought" data-thought="A playlist, a long chat and time flying by.">♫<span>Good music</span></button>
+  <button class="thought" data-thought="A silly joke that becomes an inside joke forever.">✿<span>Funny moments</span></button>
+ </div>
+ <div class="thought-result" id="thought-result">Choose one above ✨</div>
+ <button class="next primary">Next little thing <span>→</span></button>
+</section>
+<section class="step" data-step="6">
+ <div class="pill">06 · A NOTE FOR YOU</div><p class="smalltop">SOMETHING I WANTED TO SAY</p><h2>A tiny letter,<br><em>from me to you.</em></h2>
+ <div class="envelope-wrap"><div class="envelope" id="envelope"><span>♡</span><small>For Khushi</small></div></div>
+ <button class="primary" id="open-letter">Open your letter ✉</button>
+ <div class="letter" id="letter"><p>Khushi,</p><p>Thank you for being part of so many ordinary days and making them feel a little less ordinary. I hope this new year brings you confidence for your dreams, peace on difficult days, lots of reasons to laugh, and people who always cheer you on.</p><p>Keep being your lovely, funny, one-of-a-kind self. Here's to more memories and a friendship that keeps growing.</p><p class="signature">Your bestu,<br>Sujal ♡</p></div>
+</section>
+<section class="step" data-step="7">
+ <div class="pill">07 · A LITTLE GIFT</div><p class="smalltop">CHOOSE YOUR SURPRISE</p><h2>One box,<br><em>one smile.</em></h2>
+ <div class="gift-row">
+  <button class="gift" data-gift="You deserve a year full of little wins, big smiles and beautiful surprises. 🌷">🎁<span>Open me</span></button>
+  <button class="gift" data-gift="Official reminder: you are allowed to laugh loudly, dream big and take up space. ✨">🎀<span>Or me</span></button>
+  <button class="gift" data-gift="Friendship status: still collecting memories. New adventures loading… 💫">💝<span>Maybe me</span></button>
+ </div>
+ <div class="gift-result" id="gift-result">Your surprise is waiting…</div>
+ <button class="next primary">One more thing <span>→</span></button>
+</section>
+<section class="step" data-step="8">
+ <div class="pill">08 · WISHES FOR 2027</div><p class="smalltop">A FRESH PAGE, A FRESH START</p><h2>May your 2027<br>be <em>beautiful.</em></h2>
+ <div class="wish-list"><div>🌼 <span>More confidence to chase your dreams</span></div><div>☁️ <span>Peace on the cloudy days</span></div><div>🎉 <span>Unexpected reasons to celebrate</span></div><div>💛 <span>People who value your kindness</span></div><div>🌈 <span>Memories you'll smile about for years</span></div></div>
+ <button class="next primary">Save my final wish <span>→</span></button>
+</section>
+<section class="step finale" data-step="9">
+ <div class="pill">09 · THE FINAL PAGE</div><div class="firework">✺ <span>✦</span> ✺</div>
+ <p class="smalltop">AND THAT'S MY LITTLE SURPRISE…</p><h1>Happy New<br><em>Year, Khushi!</em></h1>
+ <p class="lead">May 2027 be kind to you, full of colour, laughter, new adventures and everything your heart is working towards.</p>
+ <div class="final-card"><img src="assets/photos/photo-7.webp" alt="One last favourite photo"><p>New year. New memories.<br><b>Same bestie energy. ♡</b></p></div>
+ <p class="signature">With lots of bestie wishes,<br>Sujal</p>
+ <button class="next primary" id="restart">Experience it again ↻</button>
+ <p class="hint">Made with care, just for you.</p>
+</section>
+</main>
+<footer><span>✿ made by Sujal</span><span>one little journey · 2027</span></footer>
+<script src="script.js"></script>
+</body></html>
